@@ -28,3 +28,11 @@ function calculateQuotient(num1,num2){
 
 console.log(calculateProduct(7,11));
 console.log(calculateProduct(3,0));
+
+//calcule le carre d'un nombre
+function calculateSquare(num){
+    
+    return Math.pow(num,2);
+}
+console.log(calculateSquare(2));
+console.log(calculateSquare(9));
