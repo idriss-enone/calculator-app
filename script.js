@@ -26,13 +26,20 @@ function calculateQuotient(num1,num2){
     return num1 / num2;
 }
 
-console.log(calculateProduct(7,11));
-console.log(calculateProduct(3,0));
+console.log(calculateQuotient(7,11));
+console.log(calculateQuotient(3,0));
 
-//calcule le carre d'un nombre
+//calcule le carre d'un nombre:qui est un nombre multiplié par lui meme(5*5) ou 5**2 ou Math.pow(5,2)
 function calculateSquare(num){
-    
     return Math.pow(num,2);
 }
 console.log(calculateSquare(2));
 console.log(calculateSquare(9));
+
+// Calcule La racine carrée d'un nombre: qui est un nombre multiplié par lui-meme,donne le nombre original
+function calculateSquareRoot(num){
+    return Math.sqrt(num);
+}
+console.log(calculateSquareRoot(9));
+console.log(calculateSquareRoot(25));
+console.log(calculateSquareRoot(100));
